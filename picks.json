@@ -1,98 +1,189 @@
 {
- "date": "2026-11-01",
- "range": "December 2026 – January 2027",
- "note": "Debut-volume manga (no light novels) releasing in December 2026, plus January 2027 debuts with confirmed dates. Asobi Asobase Omnibus 1 from last month's list has moved to January 5 in Dark Horse's solicits. Several Yen Press December licenses have no confirmed day yet and are left out. Links go to Barnes & Noble.",
+ "date": "2026-12-01",
+ "range": "February – March 2027",
+ "note": "Debut-volume manga (no light novels or digital-only releases) with confirmed English dates in February and March 2027. VIZ lists its spring 2027 debuts by season only, so none are included yet. Kodansha Print Club and Kodama Tales titles without a day are left out. Links go to Barnes & Noble.",
  "items": [
   {
    "tier": "S",
-   "t": "Jujutsu Kaisen Modulo, Vol. 1",
-   "meta": "Jan 5 · VIZ · shonen sci-fi action",
-   "why": "The Jujutsu Kaisen sequel, set decades later with alien visitors, drawn by Yuji Iwasaki from Gege Akutami's story. A new series for Dan's shelf next to Jujutsu Kaisen, Chainsaw Man, and Kagurabachi.",
-   "url": "https://www.barnesandnoble.com/s/Jujutsu%20Kaisen%20Modulo%20Vol%201"
+   "t": "Chewed Flesh, Ground Bones, Vol. 1",
+   "meta": "Mar 23 · Yen Press · occult horror",
+   "why": "A paranormal-magazine editor and a cameraman with a sixth sense cover occult incidents in 1999. Horror for both shelves, next to Dan's The Summer Hikaru Died and Cat's Junji Ito collections.",
+   "url": "https://www.barnesandnoble.com/s/Chewed%20Flesh%20Ground%20Bones%20Vol%201"
   },
   {
    "tier": "S",
-   "t": "Suicide Island, Vol. 1",
-   "meta": "Dec 8 · Dark Horse · survival thriller",
-   "why": "Young people who failed at suicide are left on a remote island to fend for themselves. Bleak survival story for Dan's shelf with Gantz, Alice in Borderland, and Gigant.",
-   "url": "https://www.barnesandnoble.com/s/Suicide%20Island%20Kouji%20Mori"
+   "t": "The Gray Exorcist, Vol. 1",
+   "meta": "Feb 23 · Yen Press · dark fantasy action",
+   "why": "A public-safety exorcist hunts man-eating monsters while hiding a family secret. Monster-hunting action for Dan's shelf with Jujutsu Kaisen, Chainsaw Man, and Kagurabachi.",
+   "url": "https://www.barnesandnoble.com/s/The%20Gray%20Exorcist%20Vol%201"
   },
   {
    "tier": "A",
-   "t": "Rainy Day Serenade Omnibus 1",
-   "meta": "Jan 19 · Kodansha · time-travel historical romance",
-   "why": "A recurring dream sends Hina to 1907 Japan, where a man takes her for his fiancee. Period romance with a mystery hook for Cat, next to The Apothecary Diaries and Usotoki Rhetoric.",
-   "url": "https://www.barnesandnoble.com/s/Rainy%20Day%20Serenade%20Omnibus%201"
+   "t": "Planarian Humans: The Complete Omnibus",
+   "meta": "Mar 23 · Yen Press · body horror",
+   "why": "Islanders are infected, begin regenerating, and tear each other apart. Complete in one volume. Fits Dan's Gantz and Gigant and Cat's Gyo.",
+   "url": "https://www.barnesandnoble.com/s/Planarian%20Humans%20Complete%20Omnibus"
   },
   {
    "tier": "A",
-   "t": "#Gal x Gal Yuri, Vol. 1",
-   "meta": "Jan 12 · VIZ · GL romcom",
-   "why": "Two gyaru classmates fall for each other. GL for Cat, and the gal comedy Dan already reads in Gals Can't Be Kind to Otaku?! and Hokkaido Gals Are Super Adorable!",
-   "url": "https://www.barnesandnoble.com/s/Gal%20x%20Gal%20Yuri%20Vol%201"
+   "t": "The Parasite Princess, Vol. 1",
+   "meta": "Mar 23 · Yen Press · psychological horror",
+   "why": "A college student's new roommate starts copying her life. Psychological horror for Cat next to Paranoia Cage, and for Dan next to The Summer Hikaru Died.",
+   "url": "https://www.barnesandnoble.com/s/The%20Parasite%20Princess%20Vol%201"
   },
   {
    "tier": "A",
-   "t": "Yamada's Class Diary, Vol. 1",
-   "meta": "Dec 15 · Yen Press · school romcom",
-   "why": "The only girl in a formerly all-boys class is sent to drag a truant back to school. Slice-of-life romance for Dan next to Blue Box and Please Go Home, Miss Akutsu!",
-   "url": "https://www.barnesandnoble.com/s/Yamada%27s%20Class%20Diary"
+   "t": "The Summer Romance Bloomed from a Lie: Squall",
+   "meta": "Mar 23 · Yen Press · GL drama",
+   "why": "A runaway student is taken in by her day-drinking homeroom teacher. GL drama for Cat, and for Dan next to Catch These Hands! and The Guy She Was Interested In Wasn't a Guy at All.",
+   "url": "https://www.barnesandnoble.com/s/The%20Summer%20Romance%20Bloomed%20from%20a%20Lie%20Squall"
   },
   {
    "tier": "A",
-   "t": "AIDOL Omnibus 1",
-   "meta": "Dec 1 · Kodansha · dark idol thriller",
-   "why": "An obsessive fan gains power over the electrical grid and uses it to push a mediocre idol's career. Dark showbiz story for Dan's shelf with [Oshi no Ko].",
-   "url": "https://www.barnesandnoble.com/s/AIDOL%20Omnibus%201"
+   "t": "My Crush's Crush, Vol. 1",
+   "meta": "Feb 23 · Yen Press · school romcom",
+   "why": "A rejected boy joins a club and uncovers a chain of one-sided crushes. School romance for Dan next to Blue Box and Please Go Home, Miss Akutsu!",
+   "url": "https://www.barnesandnoble.com/s/My%20Crush%27s%20Crush%20Vol%201"
+  },
+  {
+   "tier": "A",
+   "t": "Interstellar Violin 1",
+   "meta": "Mar 2 · Kodansha · music drama",
+   "why": "A boy who quit the violin meets a girl who seems to come from outer space. Coming-of-age music story for Dan next to Bocchi the Rock!, Blue Period, and Look Back.",
+   "url": "https://www.barnesandnoble.com/s/Interstellar%20Violin%201"
   },
   {
    "tier": "B",
-   "t": "Forget-Me-Not, Vol. 1",
-   "meta": "Jan 5 · Dark Horse · mature detective comedy",
-   "why": "Kenji Tsuruta's lazy Venetian detective must recover a stolen painting to inherit her grandfather's estate. Mature mystery that sits between Dan's seinen and Cat's mystery shelf.",
-   "url": "https://www.barnesandnoble.com/s/Forget-Me-Not%20Kenji%20Tsuruta"
+   "t": "Make It an Eternity, Vol. 1",
+   "meta": "Feb 23 · Yen Press · romcom",
+   "why": "A shut-in's quiet life with her brother is upended when a group of hosts moves in. Romcom for Cat next to Monthly in the Garden with My Landlord.",
+   "url": "https://www.barnesandnoble.com/s/Make%20It%20an%20Eternity%20Vol%201"
   },
   {
    "tier": "B",
-   "t": "Yakuza vs. Cat, Vol. 1",
-   "meta": "Dec 8 · VIZ · comedy",
-   "why": "A retired yakuza boss loses a turf war with a stray cat. Gag comedy for Dan next to Sho-Ha Shoten! and Komi Can't Communicate, with a cat angle for Cat's Cat Diary shelf.",
-   "url": "https://www.barnesandnoble.com/s/Yakuza%20vs.%20Cat%20Vol%201"
+   "t": "Chef in the Demon King's Castle, Vol. 1",
+   "meta": "Mar 23 · Yen Press · fantasy romcom",
+   "why": "A human chef fights to keep her job cooking for demons. Fantasy romance for Cat next to The Invisible Man and His Soon-to-Be Wife, with a food angle for Dan's She Loves to Cook and She Loves to Eat.",
+   "url": "https://www.barnesandnoble.com/s/Chef%20in%20the%20Demon%20King%27s%20Castle%20Vol%201"
   },
   {
    "tier": "B",
-   "t": "Witches Can't Be Collared, Vol. 1 (manga)",
-   "meta": "Dec 15 · Yen Press · fantasy mystery",
-   "why": "A detective partners with a convicted witch to catch a killer called the Lifetaker. Case-of-the-week mystery for Cat, next to Usotoki Rhetoric.",
-   "url": "https://www.barnesandnoble.com/s/Witches%20Can%27t%20Be%20Collared%20manga"
+   "t": "My Classmate James, Volume 1",
+   "meta": "Feb 9 · Square Enix · school romance",
+   "why": "A girl too anxious to speak in class connects with an English-speaking transfer student. Quiet romance for Dan next to Hitomi-chan Is Shy with Strangers and Komi Can't Communicate.",
+   "url": "https://www.barnesandnoble.com/s/My%20Classmate%20James%20Volume%201"
   },
   {
    "tier": "B",
-   "t": "Alma-chan Wants to Be a Family!, Vol. 1",
-   "meta": "Dec 15 · Yen Press · sci-fi family comedy",
-   "why": "Two scientists find their android insists they are her parents. Found-family comedy in the Miss Kobayashi's Dragon Maid space on Dan's shelf.",
-   "url": "https://www.barnesandnoble.com/s/Alma-chan%20Wants%20to%20Be%20a%20Family%20Vol%201"
+   "t": "The Shadow and the Flower, Volume 1",
+   "meta": "Feb 2 · TOKYOPOP · GL comedy",
+   "why": "Rival ninja girls at a hidden girls' school train in seduction jutsu. GL comedy for Cat's romance shelf. Rated 16+.",
+   "url": "https://www.barnesandnoble.com/s/The%20Shadow%20and%20the%20Flower%20Volume%201"
   },
   {
    "tier": "B",
-   "t": "Mr. Vamp Is a Vampire, Vol. 1",
-   "meta": "Dec 1 · Kodansha · vampire school comedy",
-   "why": "An immortal history teacher thinks his disguise works, and the whole school plays along. Light comedy for Dan next to Komi Can't Communicate.",
-   "url": "https://www.barnesandnoble.com/s/Mr.%20Vamp%20Is%20a%20Vampire"
+   "t": "How My Cute Girlfriend and I Started a Love Story, Volume 1",
+   "meta": "Feb 9 · TOKYOPOP · office GL",
+   "why": "A cute office worker is asked out by a stoic saleswoman. Office GL for Cat, in the same lane as Dan's Smoking Behind the Supermarket with You.",
+   "url": "https://www.barnesandnoble.com/s/How%20My%20Cute%20Girlfriend%20and%20I%20Started%20a%20Love%20Story"
   },
   {
    "tier": "B",
-   "t": "A Quirky Girl Is Inviting Me to Bed, Vol. 1",
-   "meta": "Dec 29 · Ghost Ship · mature romcom",
-   "why": "A student moves in with his older cousin in Tokyo and draws attention from several women. Fits Dan's mature comedy lane with We Started a Threesome!! and Breasts Are My Favorite Thing in the World!",
-   "url": "https://www.barnesandnoble.com/s/A%20Quirky%20Girl%20Is%20Inviting%20Me%20to%20Bed"
+   "t": "Supervillain Boy, Volume 1",
+   "meta": "Feb 16 · Square Enix · superhero action",
+   "why": "An orphan haunted by a demon dreams of becoming a supervillain after a meteor grants powers. Action for Dan next to Kaiju No. 8 and Undead Unluck.",
+   "url": "https://www.barnesandnoble.com/s/Supervillain%20Boy%20Volume%201"
+  },
+  {
+   "tier": "B",
+   "t": "Monster of Absolute Evil, Vol. 1",
+   "meta": "Mar 23 · Yen Press · crime thriller",
+   "why": "An executed cop who killed 23 murderers is pulled into a death game against other killers. Death-game thriller for Dan next to Alice in Borderland.",
+   "url": "https://www.barnesandnoble.com/s/Monster%20of%20Absolute%20Evil%20Vol%201"
+  },
+  {
+   "tier": "B",
+   "t": "H.P. Lovecraft's The Case of Charles Dexter Ward, Volume 1",
+   "meta": "Mar 30 · Dark Horse · Lovecraft horror",
+   "why": "Gou Tanabe adapts Lovecraft's story of a young man obsessed with a sinister ancestor. Literary horror adaptation for Cat next to her Junji Ito and Manga Classics shelves.",
+   "url": "https://www.barnesandnoble.com/s/Case%20of%20Charles%20Dexter%20Ward%20Gou%20Tanabe"
   },
   {
    "tier": "C",
-   "t": "Love Me to My Core, Vol. 1",
-   "meta": "Dec 15 · Yen Press · BL romance",
-   "why": "A classmate written off as a jerk wants someone to see past his looks. Rated 18+ and shelved as BL, outside both main lanes.",
-   "url": "https://www.barnesandnoble.com/s/Love%20Me%20to%20My%20Core%20An%20Momose"
+   "t": "The Chronicles of Leënde 1",
+   "meta": "Feb 23 · Kodansha · political fantasy",
+   "why": "A sheltered noblewoman travels to a land struck by a mysterious illness. Novel-based fantasy that may suit Cat next to Ascendance of a Bookworm.",
+   "url": "https://www.barnesandnoble.com/s/The%20Chronicles%20of%20Leende%201"
+  },
+  {
+   "tier": "C",
+   "t": "The Great Yet Flawed Gods, Vol. 1",
+   "meta": "Mar 23 · Yen Press · mythology comedy",
+   "why": "A comedy about the Greek pantheon's love lives. Light romcom with no close match on either shelf.",
+   "url": "https://www.barnesandnoble.com/s/The%20Great%20Yet%20Flawed%20Gods%20Vol%201"
+  },
+  {
+   "tier": "C",
+   "t": "Building a Monster Girl Harem with Forbidden Science, Vol. 1",
+   "meta": "Feb 9 · Seven Seas · monster-girl comedy",
+   "why": "Monster-girl harem comedy in the Monster Musume lane on Dan's shelf. Premise details are thin in Seven Seas' listing.",
+   "url": "https://www.barnesandnoble.com/s/Building%20a%20Monster%20Girl%20Harem%20with%20Forbidden%20Science"
+  },
+  {
+   "tier": "C",
+   "t": "The Immortal Girl's Breeding Travelogue, Vol. 1",
+   "meta": "Mar 23 · Yen Press · ecchi fantasy",
+   "why": "An immortal mage indulges her curiosity with monsters and women. Rated 18+. Fits Dan's mature comedy lane, though heavier than We Started a Threesome!!",
+   "url": "https://www.barnesandnoble.com/s/The%20Immortal%20Girl%27s%20Breeding%20Travelogue"
+  },
+  {
+   "tier": "C",
+   "t": "Übel Blatt II: Knights of the Fallen King, Vol. 1",
+   "meta": "Feb 23 · Yen Press · dark fantasy seinen",
+   "why": "Sequel to Übel Blatt, which neither collector owns. Rated 18+.",
+   "url": "https://www.barnesandnoble.com/s/Ubel%20Blatt%20II%20Knights%20of%20the%20Fallen%20King"
+  },
+  {
+   "tier": "C",
+   "t": "Dr. Ashura, Volume 1",
+   "meta": "Mar 9 · TOKYOPOP · medical drama",
+   "why": "A relentless ER doctor fights injuries and a profit-driven hospital. Workplace drama outside both main lanes.",
+   "url": "https://www.barnesandnoble.com/s/Dr.%20Ashura%20Volume%201"
+  },
+  {
+   "tier": "C",
+   "t": "The Goblin Samurai, Vol. 1",
+   "meta": "Feb 23 · Yen Press · fantasy action",
+   "why": "A one-eyed goblin becomes a legendary swordsman. Possible fit for Dan's Blade of the Moon Princess shelf.",
+   "url": "https://www.barnesandnoble.com/s/The%20Goblin%20Samurai%20Vol%201"
+  },
+  {
+   "tier": "D",
+   "t": "Seal My Lips with a Kiss, Vol. 1",
+   "meta": "Feb 23 · Yen Press · TL romance",
+   "why": "Rated 18+ office erotic romance for women. Outside both collections.",
+   "url": "https://www.barnesandnoble.com/s/Seal%20My%20Lips%20with%20a%20Kiss%20Vol%201"
+  },
+  {
+   "tier": "D",
+   "t": "Desire of the Untouchable Flower, Vol. 1",
+   "meta": "Mar 23 · Yen Press · BL",
+   "why": "Rated 18+ BL. Neither collector reads BL.",
+   "url": "https://www.barnesandnoble.com/s/Desire%20of%20the%20Untouchable%20Flower"
+  },
+  {
+   "tier": "D",
+   "t": "KasuRich, Volume 1",
+   "meta": "Mar 16 · Square Enix · BL",
+   "why": "A fan does not know the streamer he follows is stalking him back. BL, outside both lanes.",
+   "url": "https://www.barnesandnoble.com/s/KasuRich%20Volume%201"
+  },
+  {
+   "tier": "D",
+   "t": "Kidnapped by Elves, I Went from Potion Factory Alchemist to Accidental Hero, Vol. 1",
+   "meta": "Feb 2 · Seven Seas · isekai fantasy",
+   "why": "Isekai fantasy. Neither collector owns any isekai.",
+   "url": "https://www.barnesandnoble.com/s/Kidnapped%20by%20Elves%20Potion%20Factory%20Alchemist"
   }
  ]
 }
