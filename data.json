@@ -89,7 +89,7 @@
     "nextVol": "2027-01-12 — Vol. 38",
     "notes": "Kodansha; has 2× vol 1 (B&N exclusive keepsake + regular copy)",
     "donate": false,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "title": "Blue Period",
@@ -131,7 +131,7 @@
     "nextVol": "",
     "notes": "Yen Press",
     "donate": false,
-    "verified": "2026-12-23"
+    "verified": "2026-12-30"
   },
   {
     "title": "Boys Run the Riot",
@@ -270,7 +270,7 @@
     "nextVol": "2027-02-23 — Vol. 8",
     "notes": "Square Enix Manga & Books",
     "donate": false,
-    "verified": "2026-12-09"
+    "verified": "2026-12-30"
   },
   {
     "title": "Frieren: Beyond Journey's End",
@@ -485,7 +485,7 @@
     "nextVol": "TBD — Vol. 12 (FINAL)",
     "notes": "Yen Press; complete at 12 JP vols (Apr 2026); anime Apr–Jun 2025 on Crunchyroll; live-action film Aug 2025",
     "donate": false,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "title": "Look Back",
@@ -511,7 +511,7 @@
     "nextVol": "2027-03-23 — Vol. 5",
     "notes": "Denpa Books; 18 JP vols; ongoing EN release; vol 5 Mar 23 2027 per retailer listing (no Denpa product page; Dan confirmed date Nov 4 2026)",
     "donate": false,
-    "verified": "2026-11-04"
+    "verified": "2026-12-30"
   },
   {
     "title": "Miss Kobayashi's Dragon Maid",
@@ -597,12 +597,12 @@
     "ownerStatus": "Partial run",
     "jpStatus": "Ongoing",
     "enStatus": "Collected",
-    "enVols": "5",
-    "jpVols": "8+",
-    "nextVol": "2026-12-29 — Vol. 6",
-    "notes": "Seven Seas; vol 5 released Jul 28 2026; vol 6 Dec 29 2026",
+    "enVols": "6",
+    "jpVols": "9+",
+    "nextVol": "",
+    "notes": "Seven Seas; vol 5 released Jul 28 2026; vol 6 released Dec 29 2026; vol 7 not yet announced (JP at 9)",
     "donate": false,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "title": "[Oshi no Ko]",
@@ -682,7 +682,7 @@
     "nextVol": "",
     "notes": "Yen Press; JP resumed Jun 2026 after hiatus; JP vol 6 Jun 2026",
     "donate": false,
-    "verified": "2026-12-23"
+    "verified": "2026-12-30"
   },
   {
     "title": "Sho-Ha Shoten!",
@@ -938,7 +938,7 @@
     "nextVol": "TBD — Vol. 4",
     "notes": "Yen Press",
     "donate": false,
-    "verified": "2026-12-29"
+    "verified": "2026-12-30"
   },
   {
     "title": "Heart Gear",
@@ -979,7 +979,7 @@
     "nextVol": "",
     "notes": "VIZ; Vol. 1 Dec 2025, Vol. 2 Nov 2026; ongoing series",
     "donate": false,
-    "verified": "2026-12-23"
+    "verified": "2026-12-30"
   },
   {
     "title": "My Favorite VTuber Is Scary IRL",
@@ -1060,7 +1060,7 @@
     "nextVol": "",
     "notes": "VIZ; JP ongoing at 23 vols; EN at 21 (vol 21 Dec 22 2026); vol 22 not yet announced",
     "donate": false,
-    "verified": "2026-12-23"
+    "verified": "2026-12-30"
   },
   {
     "title": "Nana: 25th Anniversary Edition",
@@ -1074,7 +1074,7 @@
     "nextVol": "2027-01-12 — Omnibus 6",
     "notes": "VIZ; 2-in-1 omnibus; 25th anniversary reprint; 11 total",
     "donate": false,
-    "verified": "2026-12-29",
+    "verified": "2026-12-30",
     "progOverride": "5"
   },
   {
@@ -1224,7 +1224,7 @@
     "nextVol": "",
     "notes": "VAST Visual (digital and paperback); EN vol 5 2025 is latest, no vol 6 announced; JP publisher GOT, vol 8 May 29 2026. Cat's collection.",
     "donate": false,
-    "verified": "2026-12-23"
+    "verified": "2026-12-30"
   },
   {
     "title": "Usotoki Rhetoric",
